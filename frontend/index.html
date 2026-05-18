@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Пассажирам.РФ - Главная</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <nav class="nav">
+    <h3>Пассажирам.РФ</h3>
+    <div>
+      <a href="login.html">Войти</a>
+    </div>
+  </nav>
+  
+  <div class="container">
+    <h1>Курсы вождения</h1>
+    
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div>
+            <h3>Автобус</h3>
+            <p>Обучение вождению автобуса</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div>
+            <h3>Электробус</h3>
+            <p>Современный электротранспорт</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div>
+            <h3>Трамвай</h3>
+            <p>Вождение трамвая в городе</p>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    
+    <h2>Доступные курсы</h2>
+    <div class="order-card">
+      <h4>Курс "Автобус"</h4>
+      <p>Длительность: 3 месяца</p>
+      <p>Стоимость: 30 000 ₽</p>
+    </div>
+    <div class="order-card">
+      <h4>Курс "Электробус"</h4>
+      <p>Длительность: 4 месяца</p>
+      <p>Стоимость: 40 000 ₽</p>
+    </div>
+    <div class="order-card">
+      <h4>Курс "Трамвай"</h4>
+      <p>Длительность: 5 месяцев</p>
+      <p>Стоимость: 45 000 ₽</p>
+    </div>
+    
+    <a href="register.html" class="btn btn-primary" style="display: inline-block; text-align: center; text-decoration: none; width: 100%;">Записаться на курс</a>
+  </div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+        dynamicBullets: true,
+      },
+      autoplay: {
+        delay: 3000,
+      },
+    });
+  </script>
+</body>
+</html>

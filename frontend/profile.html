@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет - Пассажирам.РФ</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <nav class="nav">
+    <h3>Личный кабинет</h3>
+    <a href="#" onclick="logout()">Выйти</a>
+  </nav>
+  
+  <div class="container">
+    <h1 id="userName"></h1>
+    
+    <button class="btn btn-primary" onclick="window.location.href='order.html'">Создать заявку</button>
+    
+    <h2>Мои заявки</h2>
+    <div id="ordersList"></div>
+    
+    <h2>Мои отзывы</h2>
+    <div id="reviewsList"></div>
+    
+    <div class="form-group">
+      <label>Оставить отзыв</label>
+      <textarea id="reviewText" rows="3" placeholder="Ваш отзыв..."></textarea>
+    </div>
+    
+    <div class="form-group">
+      <label>Оценка</label>
+      <select id="rating">
+        <option value="5">5 звезд</option>
+        <option value="4">4 звезды</option>
+        <option value="3">3 звезды</option>
+        <option value="2">2 звезды</option>
+        <option value="1">1 звезда</option>
+      </select>
+    </div>
+    
+    <button class="btn btn-success" onclick="addReview()">Отправить отзыв</button>
+  </div>
+  
+  <script src="js/profile.js"></script>
+</body>
+</html>

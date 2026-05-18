@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформление заявки - Пассажирам.РФ</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="profile.html">← Назад</a>
+    <h3>Новая заявка</h3>
+  </nav>
+  
+  <div class="container">
+    <h2>Оформление заявки на обучение</h2>
+    
+    <div class="form-group">
+      <label>Вид транспорта</label>
+      <select id="transportType">
+        <option value="Автобус">Автобус</option>
+        <option value="Электробус">Электробус</option>
+        <option value="Трамвай">Трамвай</option>
+      </select>
+    </div>
+    
+    <div class="form-group">
+      <label>Дата начала обучения</label>
+      <input type="date" id="startDate">
+    </div>
+    
+    <div class="form-group">
+      <label>Способ оплаты</label>
+      <select id="paymentMethod">
+        <option value="Наличные">Наличные</option>
+        <option value="Карта">Банковская карта</option>
+        <option value="Рассрочка">Рассрочка</option>
+      </select>
+    </div>
+    
+    <button class="btn btn-primary" onclick="createOrder()">Отправить заявку</button>
+  </div>
+  
+  <script src="js/order.js"></script>
+</body>
+</html>

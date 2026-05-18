@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация - Пассажирам.РФ</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Регистрация</h1>
+    
+    <div class="form-group">
+      <label>Логин (мин. 6 символов)</label>
+      <input type="text" id="login" placeholder="латинские буквы и цифры">
+    </div>
+    
+    <div class="form-group">
+      <label>Пароль (мин. 8 символов)</label>
+      <input type="password" id="password" placeholder="не менее 8 символов">
+    </div>
+    
+    <div class="form-group">
+      <label>ФИО</label>
+      <input type="text" id="fio" placeholder="Иванов Иван Иванович">
+    </div>
+    
+    <div class="form-group">
+      <label>Дата рождения</label>
+      <input type="date" id="birthDate">
+    </div>
+    
+    <div class="form-group">
+      <label>E-mail</label>
+      <input type="email" id="email" placeholder="email@example.com">
+    </div>
+    
+    <div class="form-group">
+      <label>Телефон</label>
+      <input type="tel" id="phone" placeholder="+7(999)999-99-99">
+    </div>
+    
+    <button class="btn btn-primary" onclick="register()">Зарегистрироваться</button>
+    
+    <a href="login.html" class="link">Уже зарегистрированы? Войти</a>
+  </div>
+  
+  <script src="js/register.js"></script>
+</body>
+</html>
